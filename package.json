@@ -1,0 +1,81 @@
+{
+  "name": "magpie-surething",
+  "version": "0.1.2",
+  "description": "magpie / OpenCode provider plugin for SureThing (surething.io): paste one agent webhook URL and that business agent shows up as a model, with the chat request rewritten into the webhook POST and its reply streamed back.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "bin": {
+    "magpie-plugin": "./scripts/cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "src",
+    "README.md",
+    "README-TEMPLATE.md",
+    "AGENTS.md",
+    "CHECKLIST.md",
+    "HOOKS.md",
+    "UPDATING.md",
+    "CHANGELOG.md",
+    "MULTI-PROVIDER.md",
+    "NOTICE.md",
+    "LICENSE",
+    "extract-contract.py",
+    "registry-entry.json",
+    "tests",
+    "scripts",
+    "examples",
+    "ERROR-CODES.md",
+    "RECYCLING.md",
+    "GUIDE.md",
+    "OFFICIAL-SOURCES.md",
+    "SCORING.md",
+    "CONTRIBUTING.md"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "opencode-auth",
+    "provider",
+    "surething",
+    "agent",
+    "webhook"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Johorion/magpie-surething.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Johorion/magpie-surething/issues"
+  },
+  "homepage": "https://github.com/Johorion/magpie-surething#readme",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "magpie": {
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjMEIwQjE0Ii8+PHBhdGggZD0iTTkyIDQxYTMwIDMwIDAgMSAwIDAgNDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhCNUNGNiIgc3Ryb2tlLXdpZHRoPSIxMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iOTUiIGN5PSI4OCIgcj0iOS41IiBmaWxsPSIjMjJEM0VFIi8+PC9zdmc+",
+    "maxConcurrency": 2,
+    "name": "智能体 SureThing",
+    "summary": {
+      "en": "Paste one SureThing agent webhook URL and that business agent becomes a magpie model: chat requests are rewritten into the webhook POST and the agent's reply streams back.",
+      "zh": "粘贴一条 SureThing agent 的 webhook URL，这个业务 agent 就变成 magpie 里的模型：聊天请求改写成 webhook POST，回复按 SSE 流式返回。"
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check.mjs",
+    "check:errors": "node scripts/check-error-codes.mjs .",
+    "check:template": "node scripts/check.mjs --template",
+    "check:ua": "node scripts/check-ua.mjs .",
+    "create": "node scripts/create.mjs",
+    "release": "node scripts/release.mjs",
+    "score": "node scripts/score.mjs",
+    "maintenance": "node scripts/check-maintenance.mjs",
+    "check:actions": "node scripts/check-actions.mjs",
+    "publish:npm": "node scripts/publish-npm.mjs"
+  }
+}

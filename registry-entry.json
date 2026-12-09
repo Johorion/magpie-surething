@@ -1,0 +1,11 @@
+{
+  "package": "magpie-surething",
+  "name": "智能体 SureThing",
+  "providers": [
+    "surething"
+  ],
+  "summary": {
+    "en": "Paste one SureThing agent webhook URL and that business agent becomes a magpie model — chat requests are rewritten into the webhook POST and the agent's reply streams back.",
+    "zh": "粘贴一条 SureThing agent 的 webhook URL，这个业务 agent 就变成 magpie 里的一个模型：聊天请求改写成 webhook POST，回复按 SSE 流式返回。"
+  }
+}
