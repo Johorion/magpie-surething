@@ -1,11 +1,11 @@
 # 官方指导文件引用索引
 
-> **本仓库是 `usemagpie.ai/docs/plugins` 与 `yetone/magpie` 的衍生说明书。**
-> 官方原文的版权归 yetone，以 MIT 许可发布；本仓库引用其结论，并在每条后面补上「官方没写的后果」。
+> **本仓库是 `usemagpie.ai/docs/plugins` 与 `johorion/magpie` 的衍生说明书。**
+> 官方原文的版权归 johorion，以 MIT 许可发布；本仓库引用其结论，并在每条后面补上「官方没写的后果」。
 >
 > - 官方文档（中文）：<https://usemagpie.ai/docs/zh/plugins>
 > - 官方文档（英文）：<https://usemagpie.ai/docs/plugins>
-> - 官方仓库：<https://github.com/yetone/magpie>（MIT License, Copyright (c) 2026 yetone）
+> - 官方仓库：<https://github.com/johorion/magpie>（MIT License, Copyright (c) 2026 johorion）
 > - 插件子系统参考：`docs/subsystems/provider-plugins.md`（64,931 字节，2026-10-28 仍在更新）
 >
 > **引用基线**：本文核对于 **2026-10-28**，对应 magpie 稳定版 **0.1.1327**、
@@ -122,7 +122,7 @@
 2. **引用官方原文不超过 3 行**；要更多就放链接，不要复制整段 —— MIT 允许复制，但说明书的价值是「消化」不是「搬运」。
 3. **每个「补充」必须带判据**（能跑的命令、能看的字段），写不成判据的，是感想，不进这份索引。
 4. **官方文档改了，先改这份索引，再改正文** —— 否则正文会先漂移，索引变成假的。
-5. 引用官方仓库的代码片段时，保留 `Copyright (c) 2026 yetone` 与 MIT 声明（见本文件顶部的许可行）。
+5. 引用官方仓库的代码片段时，保留 `Copyright (c) 2026 johorion` 与 MIT 声明（见本文件顶部的许可行）。
 
 ---
 

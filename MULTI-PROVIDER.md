@@ -409,6 +409,6 @@ const COMMUNITY_ENTRY = {
 
 | 仓库 | 看什么 |
 |---|---|
-| [MYCF711/magpie-magicrew-auth](https://github.com/MYCF711/magpie-magicrew-auth) | 本文的来源：`makePlugin(SITE)` 工厂 + 两站网关差异标记 + 模型快照 |
-| [magpie-community/plugins · packages/workbuddy](https://github.com/magpie-community/plugins/tree/main/packages/workbuddy) | 两导出，最简形态 |
-| [magpie-community/plugins · packages/qoder](https://github.com/magpie-community/plugins/tree/main/packages/qoder) | 四导出，每站还带自己的登录方式 |
+| [johorion/magpie-magicrew-auth](https://github.com/johorion/magpie-magicrew-auth) | 本文的来源：`makePlugin(SITE)` 工厂 + 两站网关差异标记 + 模型快照 |
+| [johorion/plugins · packages/workbuddy](https://github.com/johorion/plugins/tree/main/packages/workbuddy) | 两导出，最简形态 |
+| [johorion/plugins · packages/qoder](https://github.com/johorion/plugins/tree/main/packages/qoder) | 四导出，每站还带自己的登录方式 |

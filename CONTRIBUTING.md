@@ -12,8 +12,8 @@
 |---|---|---|
 | 载体 | `usemagpie.ai/docs/plugins` + `yetone/magpie` 的 `docs/subsystems/provider-plugins.md` | 这个仓库的 GUIDE / HOOKS / SCORING |
 | 讲什么 | **规则**：钩子叫什么、返回值什么意思、什么时候调 | **后果**：少写一个字段会怎样、写错一个值会怎样、怎么验 |
-| 谁维护 | yetone | 任何人（见下） |
-| 许可 | MIT, Copyright (c) 2026 yetone | MIT，引用部分保留原归属 |
+| 谁维护 | johorion | 任何人（见下） |
+| 许可 | MIT, Copyright (c) 2026 johorion | MIT，引用部分保留原归属 |
 
 **我们不声称「比官方全」。** 2026-10-26 那条 `auth.checkin` 的缺口被补上之后（[issue #392](https://github.com/magpie-community/plugins/issues/392) → magpie v0.1.1582），
 任何「官方漏了 X」的说法都必须**当场给出 grep 证据**，否则就是过期陈述。见 [OFFICIAL-SOURCES.md](./OFFICIAL-SOURCES.md) 第二节。
@@ -71,7 +71,7 @@ npm pack --dry-run            # 打包面：README / CHANGELOG / 新文档在不
   写明 *"PRs are open to collaborators only"*，且对 low-value PR 有明确的 block 政策。
 - **正确形态是 issue，内容是缺陷 + 证据。** 先例：[#392](https://github.com/magpie-community/plugins/issues/392)
   （官方文档缺 `auth.checkin`）—— 附二进制契约原文、社区三个包的实际用法、真实状态文件、第三方适配器引用；
-  yetone 当天回复并在 v0.1.1582 补齐 en/zh/ja 三语，issue 当天关闭。
+  johorion 当天回复并在 v0.1.1582 补齐 en/zh/ja 三语，issue 当天关闭。
 - **邀请共创的正确说法**是：「我逐条核了官方 22 个锚点，这 8 条规则官方没写后果（附 grep 证据），
   已整理成可执行判据；请确认哪几条是官方有意不写的。」——**不是**「我做了个脚手架，请看看」。
 
@@ -79,5 +79,5 @@ npm pack --dry-run            # 打包面：README / CHANGELOG / 新文档在不
 
 ## 六、许可与归属
 
-本仓库以 MIT 发布。引用的官方文档与 `yetone/magpie` 代码片段版权归 **yetone**（MIT, Copyright (c) 2026 yetone）。
+本仓库以 MIT 发布。引用的官方文档与 `johorion/magpie` 代码片段版权归 **johorion**（MIT, Copyright (c) 2026 johorion）。
 引用超过 3 行时，在引用处保留这句归属。详见 [OFFICIAL-SOURCES.md](./OFFICIAL-SOURCES.md) 顶部。

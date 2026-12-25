@@ -190,8 +190,8 @@ magpie 从**仓库**读 license，不是从 npm。把归属说明插在版权行
 GitHub 的分类器会放弃解析：
 
 ```
-MYCF711/magpie-officeace  → NOASSERTION   ← 卡片没有许可那一格
-MYCF711/magpie-plugin-scaffold → MIT
+johorion/magpie-officeace  → NOASSERTION   ← 卡片没有许可那一格
+johorion/magpie-plugin-scaffold → MIT
 ```
 
 **做法**：MIT 正文一字不动占满整个 `LICENSE`，归属说明放 `NOTICE.md`。自查：
@@ -264,8 +264,8 @@ magpie 搜索走 npm 的 `/-/v1/search`。`keywords` 要含 `opencode` + `plugin
 
 ## 完整实例
 
-`MYCF711/magpie-loomy-auth` 的 README 是按这份模板写的，可以对照：
-[github.com/MYCF711/magpie-loomy-auth](https://github.com/MYCF711/magpie-loomy-auth)
+`johorion/magpie-loomy-auth` 的 README 是按这份模板写的，可以对照：
+[github.com/johorion/magpie-loomy-auth](https://github.com/johorion/magpie-loomy-auth)
 
 > 它写在「模型段」改版之前，那一段还是旧写法（整表列出）。**模型段以本模板为准** ——
 > 发行商开头，表格只留各家最新 / 热门。
